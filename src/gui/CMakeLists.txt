@@ -25,7 +25,6 @@ ki18n_wrap_ui(picmi_gui
 
 target_link_libraries(picmi_gui
     KDEGames6
-    KF6::CoreAddons
     KF6::I18n
     KF6::XmlGui
     Qt6::Core
