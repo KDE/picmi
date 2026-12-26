@@ -5,13 +5,14 @@
 # Einars Sprugis <einars8@gmail.com>, 2013.
 # Maris Nartiss <maris.kde@gmail.com>, 2013.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: picmi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-21 00:42+0000\n"
-"PO-Revision-Date: 2024-05-28 13:42+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -255,7 +256,7 @@ msgstr "Modinātājs"
 #: levels/default.xml:195
 #, kde-format
 msgid "Taxi!"
-msgstr "Taksometrs"
+msgstr "Taksometrs!"
 
 #. i18n: tag board attribute name
 #: levels/default.xml:226
@@ -387,7 +388,7 @@ msgstr "Telefons"
 #: levels/default.xml:520
 #, kde-format
 msgid "Shopping Cart"
-msgstr "Iepirkšanās grozs"
+msgstr "Iepirkumu ratiņi"
 
 #. i18n: tag board attribute name
 #: levels/default.xml:524 src/main.cpp:44
@@ -405,7 +406,7 @@ msgstr "Mobilais tālrunis"
 #: levels/default.xml:532
 #, kde-format
 msgid "Calculator"
-msgstr "Skaitīkļi"
+msgstr "Kalkulators"
 
 #. i18n: tag board attribute name
 #: levels/default.xml:536
@@ -491,7 +492,7 @@ msgstr "Darbības kopš pēdējās saglabātās pozīcijas: %1"
 #: src/gui/mainwindow.cpp:302
 #, kde-format
 msgid "Congratulations, you have solved this board!"
-msgstr "Apsveicam, Tev izdevās atrisināt mīklu!"
+msgstr "Apsveicam, tev izdevās atrisināt mīklu!"
 
 #: src/gui/mainwindow.cpp:303 src/gui/mainwindow.cpp:311
 #, kde-format
@@ -502,7 +503,7 @@ msgstr "Mīkla ir atrisināta!"
 #: src/gui/mainwindow.cpp:309
 #, kde-format
 msgid "Congratulations, you have solved board '%1'!"
-msgstr "Apsveicam, Te izdevās atrisināt mīklu „%1“!"
+msgstr "Apsveicam, tev izdevās atrisināt mīklu „%1“!"
 
 #: src/gui/selectboardwindow.cpp:146
 #, kde-format
@@ -690,7 +691,7 @@ msgstr "Fona attēls"
 #, kde-format
 msgctxt "default background image"
 msgid "Default"
-msgstr "Noklusētais"
+msgstr "Noklusējuma"
 
 #. i18n: ectx: property (text), widget (QRadioButton, bgCustomRadioButton)
 #: src/gui/settingswindow.ui:48
@@ -709,20 +710,20 @@ msgstr "Fontu krāsas"
 #: src/gui/settingswindow.ui:94
 #, kde-format
 msgid "Solved streaks:"
-msgstr "Atrisināšanas sērija:"
+msgstr "Atrisinātās virknes:"
 
 #. i18n: ectx: property (text), widget (QLabel, fontColorUnsolvedLabel)
 #: src/gui/settingswindow.ui:110
 #, kde-format
 msgid "Unsolved streaks:"
-msgstr "Neatrisināšanas sērija:"
+msgstr "Neatrisinātās virknes:"
 
 #. i18n: ectx: property (text), widget (QPushButton, fontColorSolvedPushButton)
 #. i18n: ectx: property (text), widget (QPushButton, fontColorUnsolvedPushButton)
 #: src/gui/settingswindow.ui:120 src/gui/settingswindow.ui:127
 #, kde-format
 msgid "Edit…"
-msgstr "Rediģēt..."
+msgstr "Rediģēt…"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: src/gui/settingswindow.ui:145
@@ -757,12 +758,12 @@ msgstr "Novērst kļūdas:"
 #: src/main.cpp:46
 #, kde-format
 msgid "Picmi - a nonogram puzzle game"
-msgstr "„Picmi“ — nomogrammu mīklu spēle"
+msgstr "„Picmi“ — nonogrammu mīklu spēle"
 
 #: src/main.cpp:48
 #, kde-format
 msgid "(c) 2012 - 2015 The Picmi Authors"
-msgstr "(c) 2012—2015 „Picmi“ autori"
+msgstr "(c) 2012–2015 „Picmi“ autori"
 
 #: src/main.cpp:51
 #, kde-format
