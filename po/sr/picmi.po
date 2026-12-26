@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: picmi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-21 00:42+0000\n"
-"PO-Revision-Date: 2026-10-09 22:30+0200\n"
+"PO-Revision-Date: 2026-10-09 22:50+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
@@ -327,7 +327,7 @@ msgstr "Завртањ"
 #: levels/default.xml:450 levels/default.xml:468 levels/default.xml:486
 #, kde-format
 msgid "Zack Rusin"
-msgstr "Зaк Расин"
+msgstr "Зак Расин"
 
 #. i18n: tag board attribute name
 #: levels/default.xml:414
